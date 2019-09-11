@@ -10,4 +10,4 @@ Började med front-end. Kom en bra bit på vägen. Jag använder bootstrap för 
 Lyckades idag fixa till sorteringen, samt refaktorera om lite i koden. Jag ändrade även stylingen så att det ser lite bättre ut, samt blir mer responsivt till skärmstorlek. Lite ovan vid bootstrap så det tog längre tid än vad jag vill erkänna. :)
 
 Utförde även tester på en virtuell Ubuntu så det har lyckligtvis inte blivit någonting fel med versionshanteringen heller.
-![](https://imgur.com/a/hd41sVd)
+![](https://i.imgur.com/Xn7jH9p.png)
