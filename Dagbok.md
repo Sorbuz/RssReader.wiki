@@ -15,4 +15,4 @@ Utförde även tester på en virtuell Ubuntu så det har lyckligtvis inte blivit
 ![](https://i.imgur.com/Xn7jH9p.png)
 
 ## 2019-09-12
-Blev idag klar med minimikraven för projektet. Det sista jag gjorde var att sortera nyheterna på vilken källa de kommer ifrån när användaren klickar på länkarna. Jag använde EventEmitter och gick genom app-root för att göra detta. Jag är osäker på om det är det absolut bästa sättet att göra det på men jag blev iallfall helt klart nöjd med resultatet.
+Blev idag klar med minimikraven för projektet. Det sista jag gjorde var att sortera nyheterna på vilken källa de kommer ifrån när användaren klickar på länkarna. Jag använde EventEmitter och gick genom app-root för att göra detta. Jag är osäker på om det är det absolut bästa sättet att göra det på men jag blev iallafall helt klart nöjd med resultatet.
